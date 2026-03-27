@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+.DS_Store
+
+# LangGraph API
+.langgraph_api
+
+# Embedded repos
+insurance-optimizer-agent

@@ -1,0 +1,32 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# Never commit terraform.tfvars to source control.
+
+auth0_domain                   = "your-tenant.us.auth0.com"
+auth0_management_client_id     = "MANAGEMENT_APP_CLIENT_ID"
+auth0_management_client_secret = "MANAGEMENT_APP_CLIENT_SECRET"
+
+api_identifier = "https://api.insurance-optimizer.io"
+
+frontend_callback_urls = [
+  "http://localhost:3000/auth/callback",
+  "https://your-production-domain.com/auth/callback"
+]
+
+frontend_logout_urls = [
+  "http://localhost:3000",
+  "https://your-production-domain.com"
+]
+
+frontend_web_origins = [
+  "http://localhost:3000",
+  "https://your-production-domain.com"
+]
+
+token_namespace        = "https://insurance-optimizer.io"
+backend_webhook_url    = "https://api.your-production-domain.com"
+backend_webhook_secret = "a-strong-random-secret-min-32-chars"
+brand_logo_url         = "https://your-production-domain.com/logo.png"
+
+# Optional — Insurance Optimizer Agent (regular_web) + defaults for local dev
+agent_base_url     = "http://localhost:3000"
+agent_callback_url = "http://localhost:3000/auth/callback"
